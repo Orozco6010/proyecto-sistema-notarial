@@ -1,0 +1,12 @@
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Base de datos SQLite
+database/notaria.db
+
+# Configuración de VS Code
+.vscode/
+
+# Archivos de registro
+*.log
